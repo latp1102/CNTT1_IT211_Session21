@@ -1,6 +1,6 @@
 package com.ktradaugio.security;
 
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.entity.User;
 import com.ktradaugio.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.*;

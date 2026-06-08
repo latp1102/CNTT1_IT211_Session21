@@ -1,14 +1,10 @@
 package com.ktradaugio.service;
 
-import com.ktradaugio.dto.*;
-import com.ktradaugio.entity.RefreshToken;
-import com.ktradaugio.entity.Role;
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.constant.Role;
+import com.ktradaugio.model.entity.User;
+import com.ktradaugio.model.dto.RegisterRequest;
 import com.ktradaugio.repository.UserRepository;
-import com.ktradaugio.security.JwtTokenProvider;
 import lombok.RequiredArgsConstructor;
-import org.springframework.security.authentication.*;
-import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 

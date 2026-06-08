@@ -1,4 +1,4 @@
-package com.ktradaugio.entity;
+package com.ktradaugio.model.constant;
 
 public enum Role {
     ADMIN,

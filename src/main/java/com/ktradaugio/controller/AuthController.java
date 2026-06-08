@@ -1,7 +1,7 @@
 package com.ktradaugio.controller;
 
-import com.ktradaugio.dto.*;
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.entity.User;
+import com.ktradaugio.model.dto.RegisterRequest;
 import com.ktradaugio.repository.UserRepository;
 import com.ktradaugio.service.AuthService;
 import lombok.RequiredArgsConstructor;

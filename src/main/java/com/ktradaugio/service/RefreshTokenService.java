@@ -1,7 +1,7 @@
 package com.ktradaugio.service;
 
-import com.ktradaugio.entity.RefreshToken;
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.entity.RefreshToken;
+import com.ktradaugio.model.entity.User;
 import com.ktradaugio.exception.ResourceNotFoundException;
 import com.ktradaugio.repository.RefreshTokenRepository;
 import com.ktradaugio.repository.UserRepository;

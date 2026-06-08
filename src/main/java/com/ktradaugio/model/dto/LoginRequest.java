@@ -1,4 +1,4 @@
-package com.ktradaugio.dto;
+package com.ktradaugio.model.dto;
 
 import lombok.*;
 
@@ -6,8 +6,7 @@ import lombok.*;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-public class RegisterRequest {
-    private String fullName;
+public class LoginRequest {
     private String username;
     private String password;
 }

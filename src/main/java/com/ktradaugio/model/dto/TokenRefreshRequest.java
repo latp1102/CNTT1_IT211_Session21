@@ -1,4 +1,4 @@
-package com.ktradaugio.dto;
+package com.ktradaugio.model.dto;
 
 import lombok.*;
 

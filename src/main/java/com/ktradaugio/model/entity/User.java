@@ -1,5 +1,6 @@
-package com.ktradaugio.entity;
+package com.ktradaugio.model.entity;
 
+import com.ktradaugio.model.constant.Role;
 import jakarta.persistence.*;
 import lombok.*;
 

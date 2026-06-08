@@ -1,4 +1,4 @@
-package com.ktradaugio.dto;
+package com.ktradaugio.model.dto;
 
 import lombok.*;
 
@@ -7,7 +7,9 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class TokenRefreshResponse {
+public class JwtRes {
+    private String fullName;
     private String accessToken;
     private String refreshToken;
+    private String role;
 }

@@ -1,7 +1,6 @@
 package com.ktradaugio.repository;
 
-import com.ktradaugio.entity.RefreshToken;
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.entity.RefreshToken;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

@@ -1,6 +1,6 @@
 package com.ktradaugio.repository;
 
-import com.ktradaugio.entity.User;
+import com.ktradaugio.model.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
